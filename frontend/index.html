@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Threat Map</title>
+    
+    <!-- MapLibre -->
+    <script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
+    <link href="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.css" rel="stylesheet" />
+
+    <!-- Deck.gl -->
+    <script src="https://unpkg.com/deck.gl@8.9.35/dist.min.js"></script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <div id="map"></div>
+        <div class="hud">
+            <div class="header">
+                <h1>GLOBAL THREAT VECTOR</h1>
+                <div class="status-indicator">
+                    <div class="dot"></div>
+                    <span id="connection-status">DISCONNECTED</span>
+                </div>
+            </div>
+            
+            <div class="stats-panel">
+                <div class="stat-box">
+                    <label>EVENTS/SEC</label>
+                    <div class="value" id="events-per-sec">0</div>
+                </div>
+                <div class="stat-box">
+                    <label>ACTIVE THREATS</label>
+                    <div class="value" id="active-threats">0</div>
+                </div>
+            </div>
+
+            <div class="console-log" id="console-log">
+                <!-- Logs will appear here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
